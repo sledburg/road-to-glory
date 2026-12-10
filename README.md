@@ -1,5 +1,5 @@
-# Road to Glory v1.0
-No dependencies or build step. Original pixel graphics drawn on canvas. Career, custom wrestler, local pass-and-play and sequential five-opponent Rumble. Online multiplayer and simultaneous multi-wrestler combat are not implemented. Saves are local to each browser/device.
+# Road to Glory v1.6
+No dependencies or build step. Original pixel graphics drawn on canvas. Career, local pass-and-play and sequential five-opponent Rumble. Online multiplayer and simultaneous multi-wrestler combat are not implemented. Saves are local to each browser/device.
 
 ## Publish on GitHub Pages
 1. Sign in at https://github.com and create a public repository named road-to-glory (free Pages hosting). Do not add private information.
@@ -19,4 +19,7 @@ Run python3 -m http.server 8000 in this directory, open http://localhost:8000. D
 1. Test mobile installation and balance moves. 2. Add custom moves, more sprites and save export. 3. Add simultaneous rumble and match types. 4. Add authoritative online match server, private room codes and reconnect handling. 5. Consider Capacitor for app stores. Use original or licensed graphics and music.
 
 ## Version 1.2
-12 selectable wrestlers, animated moves, kick button and named finishers. Local multiplayer and sequential Rumble retained. Upload all files to replace v1.0.
+12 selectable wrestlers, animated moves, kick button and named finishers. Local multiplayer and sequential Rumble retained. Upload all files to replace v1.6.
+
+## Version 1.6
+All 12 wrestlers, three modes, visual roster, turn-based signature finishers, difficulty and health zones. Successful damage leaving opponent at 30–69 HP restores 1 HP; below 30 restores 8 HP. Suggestions replace custom creation; they are saved locally and can be copied to share, not automatically transmitted. Upload all files to update your existing GitHub Pages site. This standalone adaptation has not been tested on a phone.
