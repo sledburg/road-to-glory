@@ -17,3 +17,6 @@ Run python3 -m http.server 8000 in this directory, open http://localhost:8000. D
 
 ## Roadmap
 1. Test mobile installation and balance moves. 2. Add custom moves, more sprites and save export. 3. Add simultaneous rumble and match types. 4. Add authoritative online match server, private room codes and reconnect handling. 5. Consider Capacitor for app stores. Use original or licensed graphics and music.
+
+## Version 1.2
+12 selectable wrestlers, animated moves, kick button and named finishers. Local multiplayer and sequential Rumble retained. Upload all files to replace v1.0.
