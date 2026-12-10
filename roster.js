@@ -3,3 +3,18 @@ export const roster=[
 export const moves=[['strike','Punch',8,12],['kick','Superkick',11,16],['slam','Body slam',12,17],['dive','Flying elbow',15,23],['reverse','Block & counter',5,9],['finish','Finisher',0,0],['pin','Pin',0,0]];
 const specs=[[5,46,'bomb'],[4,39,'splash'],[7,60,'avalanche'],[4,40,'spin'],[6,53,'choke'],[5,45,'cutter'],[5,44,'ddt'],[6,55,'truck'],[4,38,'kick'],[5,48,'neck'],[5,47,'dragon'],[6,52,'suplex']];
 roster.forEach((f,i)=>{[f.unlock,f.damage,f.animation]=specs[i]});
+
+export const women=[
+['Athena',1.07,1.12,'#c99170','#49302a','braid','#d3a137','Olympus Bomb',5,48,'bomb',95,63],
+['Scarlet Fury',.98,.94,'#e8b492','#a72b25','long','#c62b45','Crimson Cutter',5,45,'cutter',86,82],
+['Luna Eclipse',.85,.74,'#e6ba9d','#d6d9ed','long','#7656c5','Moonfall Splash',4,39,'splash',60,99],
+['La Tormenta',.9,.8,'#b67d53','#f3cf43','mask','#147d99','Thunder Spiral',4,41,'spin',67,96],
+['Valkyrie',1.2,1.28,'#e0af87','#e5b74e','braid','#576981','Valhalla Slam',7,60,'avalanche',100,39],
+['Jade Vortex',.94,.85,'#bd8764','#22202a','bun','#22975e','Emerald DDT',5,44,'ddt',72,87],
+['Black Widow',1,.99,'#b57c5b','#d83e50','mask','#29232d','Widow Chokeslam',6,53,'choke',92,66],
+['Nova Storm',.88,.78,'#d69b73','#54cce6','spike','#2874dc','Supernova Kick',4,38,'kick',63,100],
+['Diamond Queen',1.03,1.04,'#855238','#28212c','long','#e5d4e7','Diamond Suplex',6,52,'suplex',90,82],
+['Raven',.96,.88,'#d2a182','#171820','long','#493064','Raven Neckbreaker',5,48,'neck',80,78],
+['Dragon Empress',.92,.84,'#d6a17b','#211e20','bun','#b93138','Empress Rising Kick',5,47,'dragon',82,89],
+['Iron Rose',1.06,1.35,'#9b6344','#39242d','short','#b34572','Rose Rampage',6,55,'truck',98,45]
+].map(([name,h,w,skin,hair,cut,color,finisher,unlock,damage,animation,power,speed])=>({name,h,w,skin,hair,cut,color,finisher,unlock,damage,animation,power,speed,female:true}));

@@ -23,3 +23,6 @@ Run python3 -m http.server 8000 in this directory, open http://localhost:8000. D
 
 ## Version 1.6
 All 12 wrestlers, three modes, visual roster, turn-based signature finishers, difficulty and health zones. Successful damage leaving opponent at 30–69 HP restores 1 HP; below 30 restores 8 HP. Suggestions replace custom creation; they are saved locally and can be copied to share, not automatically transmitted. Upload all files to update your existing GitHub Pages site. This standalone adaptation has not been tested on a phone.
+
+## V1.7
+Switch between men and women on the menu. Each division has 12 wrestlers and separate saved career progress. All modes use the selected division. Suggestions remain local.
