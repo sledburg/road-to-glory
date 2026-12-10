@@ -1,2 +1,19 @@
-# road-to-glory
-retro pixel-art wrestling championship game
+# Road to Glory v1.0
+No dependencies or build step. Original pixel graphics drawn on canvas. Career, custom wrestler, local pass-and-play and sequential five-opponent Rumble. Online multiplayer and simultaneous multi-wrestler combat are not implemented. Saves are local to each browser/device.
+
+## Publish on GitHub Pages
+1. Sign in at https://github.com and create a public repository named road-to-glory (free Pages hosting). Do not add private information.
+2. Extract the ZIP. In the repository choose Add file > Upload files. Upload the contents of this folder, not the enclosing folder. Commit to main.
+3. Open Settings > Pages. Under Build and deployment choose Deploy from a branch, main, / (root), Save.
+4. Wait for deployment and open the URL shown in Pages, normally https://YOUR-USERNAME.github.io/road-to-glory/.
+5. On iPhone open the URL in Safari, Share > Add to Home Screen, enable Open as Web App if shown, Add. On Android Chrome use its menu > Install app or Add to Home screen. Share the URL with friends.
+6. Open once online, then test airplane mode. Test every mode and verify progress survives closing and reopening.
+
+## Edit and release
+index.html: layout; style.css: appearance; roster.js: moves and opponents; engine.js: combat rules; game.js: screens, graphics, career and saves; manifest.json: installation; sw.js: offline cache. Icons are PNG files. Use a development branch for experiments. To publish an update, change the cache version in sw.js and header version in index.html, update the cache file list if needed, then commit to main. Reopen the app online to receive updates; a further reload may be necessary. Keep the same URL and storage key to preserve progress. Use GitHub commit history to revert changes, then bump cache version again. Browser storage may be cleared by the user or OS; no cloud backup yet.
+
+## Local testing
+Run python3 -m http.server 8000 in this directory, open http://localhost:8000. Do not open index.html as a file: modules and service workers require a web origin. Actual phone installation requires HTTPS hosting.
+
+## Roadmap
+1. Test mobile installation and balance moves. 2. Add custom moves, more sprites and save export. 3. Add simultaneous rumble and match types. 4. Add authoritative online match server, private room codes and reconnect handling. 5. Consider Capacitor for app stores. Use original or licensed graphics and music.
