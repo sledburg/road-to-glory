@@ -26,3 +26,6 @@ All 12 wrestlers, three modes, visual roster, turn-based signature finishers, di
 
 ## V1.7
 Switch between men and women on the menu. Each division has 12 wrestlers and separate saved career progress. All modes use the selected division. Suggestions remain local.
+
+## V1.8
+Feedback opens the configured email application with the recipient sledburg@gmail.com, subject Road to Glory Feedback plus the displayed game version, and a prefilled body. Players must send the email themselves. A configured email handler is required. The address is visible to players. Gameplay and career storage are unchanged.
