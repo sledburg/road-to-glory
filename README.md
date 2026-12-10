@@ -1,3 +1,7 @@
+# Road to Glory V2.1
+
+Based directly on V1.8. Individual records and six transferable championships are saved on this device. Select a superstar and challenge a champion. Upload all extracted files to the existing GitHub Pages repository. Feedback uses the current version in the email subject.
+
 # Road to Glory v1.6
 No dependencies or build step. Original pixel graphics drawn on canvas. Career, local pass-and-play and sequential five-opponent Rumble. Online multiplayer and simultaneous multi-wrestler combat are not implemented. Saves are local to each browser/device.
 
@@ -29,3 +33,6 @@ Switch between men and women on the menu. Each division has 12 wrestlers and sep
 
 ## V1.8
 Feedback opens the configured email application with the recipient sledburg@gmail.com, subject Road to Glory Feedback plus the displayed game version, and a prefilled body. Players must send the email themselves. A configured email handler is required. The address is visible to players. Gameplay and career storage are unchanged.
+
+## V2.1 real-time controls
+Drag the joystick while pressing attacks. Hold Block to reduce damage. Finishers charge in 12–21 seconds. Pin attempts briefly pause movement. Two-player mode uses two sets of controls on one device. The Mountain is taller (7 ft 6 in) with a longer beard. Records and titles remain local to each browser. This package adapts the existing downloadable V1.9 graphics, rather than copying the in-chat renderer exactly.
