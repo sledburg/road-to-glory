@@ -36,3 +36,7 @@ Feedback opens the configured email application with the recipient sledburg@gmai
 
 ## V2.1 real-time controls
 Drag the joystick while pressing attacks. Hold Block to reduce damage. Finishers charge in 12–21 seconds. Pin attempts briefly pause movement. Two-player mode uses two sets of controls on one device. The Mountain is taller (7 ft 6 in) with a longer beard. Records and titles remain local to each browser. This package adapts the existing downloadable V1.9 graphics, rather than copying the in-chat renderer exactly.
+
+
+## V2.4
+28 wrestlers (16 men, 12 women). Adds The Outlaw, Dark Titan, Yokozan and The Gladiator. Original Unmovable synthesized match music with mute and volume. Replace all repository files with this package.

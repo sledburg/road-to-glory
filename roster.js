@@ -18,3 +18,9 @@ export const women=[
 ['Dragon Empress',.92,.84,'#d6a17b','#211e20','bun','#b93138','Empress Rising Kick',5,47,'dragon',82,89],
 ['Iron Rose',1.06,1.35,'#9b6344','#39242d','short','#b34572','Rose Rampage',6,55,'truck',98,45]
 ].map(([name,h,w,skin,hair,cut,color,finisher,unlock,damage,animation,power,speed])=>({name,h,w,skin,hair,cut,color,finisher,unlock,damage,animation,power,speed,female:true}));
+roster.push(...[
+['The Outlaw',1.12,1.25,'#c28e69','#382a23','short','#34343c','Outlaw Bomb',6,55,'bomb',97,62,{beard:true,tattoo:true}],
+['Dark Titan',1.29,1.02,'#d1a080','#17151c','long','#392c50','Darkness Drop',6,57,'choke',96,64,{singlet:true}],
+['Yokozan',1.04,1.65,'#c99572','#211c22','bun','#a42d35','Sumo Crush',8,65,'crush',100,28,{sumo:true}],
+['The Gladiator',1.08,1.23,'#b97849','#211c1c','short','#bd2869','Gladiator Press',6,58,'press',99,76,{muscle:true}]
+].map(([name,h,w,skin,hair,cut,color,finisher,unlock,damage,animation,power,speed,extra])=>({name,h,w,skin,hair,cut,color,finisher,unlock,damage,animation,power,speed,style:'Powerhouse',...extra})));
