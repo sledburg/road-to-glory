@@ -51,3 +51,6 @@ V2.7: During a human pin, tap anywhere on the game page to attempt a kick-out. T
 
 ## V2.9
 Adds The Tribal King, with long black hair, beard, tribal tattoos, red necklace and Royal Spear (62 damage, 15-second charge). All prior modes remain.
+
+## V3.0 — Battle of the Giants
+Adds four selectable giants with distinct pixel-art gear, hair and body shapes, finishers and stats. Existing modes and records retained.

@@ -28,3 +28,9 @@ roster.push(...[
 roster.push({name:'Riot',h:1.11,w:1.18,skin:'#ce986d',hair:'#f04439',cut:'mohawk',color:'#d83b35',finisher:'Riot Bomb',unlock:6,damage:56,animation:'bomb',power:94,speed:79,beard:true,beardColor:'#50352b',style:'Powerhouse',height:'6′4″',weight:275},{name:'Neon Havoc',h:.98,w:.88,skin:'#dfb18c',hair:'#24bfff',hairAccent:'#a85bff',cut:'mohawk',color:'#492c80',finisher:'Neon Thunder Kick',unlock:4,damage:49,animation:'kick',power:78,speed:98,style:'High flyer',height:'5′11″',weight:210});
 
 roster.push({name:'The Tribal King',h:1.08,w:1.18,skin:'#bb825c',hair:'#19191e',cut:'long',color:'#24242a',finisher:'Royal Spear',unlock:5,damage:62,animation:'spear',power:98,speed:88,beard:true,beardColor:'#232024',tribal:true,style:'Powerhouse',height:'6′3″',weight:265});
+roster.push(...[
+{name:'The Colossus',h:1.32,w:1.48,skin:'#c99b80',hair:'#63402e',cut:'bald',color:'#292932',finisher:'Colossus Chokeslam',unlock:7,damage:65,animation:'choke',power:99,speed:48,beard:true,giantLook:'colossus',singlet:true,height:'7′1″',weight:390},
+{name:'The Undertaker of Doom',h:1.26,w:1.12,skin:'#c49a7b',hair:'#382a25',cut:'long',color:'#18181e',finisher:'Graveyard Piledriver',unlock:6,damage:63,animation:'piledriver',power:97,speed:72,beard:true,giantLook:'doom',height:'6′10″',weight:310},
+{name:'The Great Titan',h:1.36,w:1.29,skin:'#b78458',hair:'#211d1b',cut:'long',color:'#bd202b',finisher:'Titan Skull Crush',unlock:7,damage:68,animation:'crush',power:100,speed:39,giantLook:'titan',height:'7′3″',weight:350},
+{name:'The Immortal Giant',h:1.38,w:1.68,skin:'#d19b77',hair:'#35261f',cut:'short',color:'#242424',finisher:'Giant Body Splash',unlock:8,damage:72,animation:'splash',power:100,speed:25,giantLook:'immortal',height:'7′4″',weight:520}
+].map(f=>({...f,style:'Powerhouse'})));
