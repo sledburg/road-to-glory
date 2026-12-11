@@ -34,3 +34,9 @@ roster.push(...[
 {name:'The Great Titan',h:1.36,w:1.29,skin:'#b78458',hair:'#211d1b',cut:'long',color:'#bd202b',finisher:'Titan Skull Crush',unlock:7,damage:68,animation:'crush',power:100,speed:39,giantLook:'titan',height:'7′3″',weight:350},
 {name:'The Immortal Giant',h:1.38,w:1.68,skin:'#d19b77',hair:'#35261f',cut:'short',color:'#242424',finisher:'Giant Body Splash',unlock:8,damage:72,animation:'splash',power:100,speed:25,giantLook:'immortal',height:'7′4″',weight:520}
 ].map(f=>({...f,style:'Powerhouse'})));
+
+roster.push(...[
+{name:'Steel Venom',h:1.14,w:1.22,skin:'#c79573',hair:'#dce4ed',cut:'spike',color:'#9d2638',finisher:'Venom Bomb',unlock:5,damage:62,animation:'bomb',power:95,speed:91,height:'6′5″',weight:280,singlet:true,required:10},
+{name:'The Warlord',h:1.30,w:1.45,skin:'#ad7855',hair:'#d5a43b',cut:'mask',color:'#29232c',finisher:'War Hammer',unlock:5,damage:75,animation:'choke',power:100,speed:85,height:'7′0″',weight:365,singlet:true,required:20},
+{name:'The Almighty',h:1.39,w:1.52,skin:'#d2a078',hair:'#f2edf8',cut:'long',color:'#d5a43b',finisher:'Armageddon',unlock:4,damage:90,animation:'press',power:100,speed:100,height:'7′5″',weight:410,singlet:true,required:40}
+].map(f=>({...f,style:'Legend'})));

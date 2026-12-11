@@ -54,3 +54,6 @@ Adds The Tribal King, with long black hair, beard, tribal tattoos, red necklace 
 
 ## V3.0 — Battle of the Giants
 Adds four selectable giants with distinct pixel-art gear, hair and body shapes, finishers and stats. Existing modes and records retained.
+
+## V3.1 Unlockable Legends
+Steel Venom (10), The Warlord (20), The Almighty (40). Each completed bout counts once, including losses and tag matches. Exiting early does not count. Counter starts at zero on upgrade because old records cannot reliably distinguish tag matches. Progress is local to this browser.
