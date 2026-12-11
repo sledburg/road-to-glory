@@ -57,3 +57,6 @@ Adds four selectable giants with distinct pixel-art gear, hair and body shapes, 
 
 ## V3.1 Unlockable Legends
 Steel Venom (10), The Warlord (20), The Almighty (40). Each completed bout counts once, including losses and tag matches. Exiting early does not count. Counter starts at zero on upgrade because old records cannot reliably distinguish tag matches. Progress is local to this browser.
+
+## V3.2 Ultimate Wrestling Edition (experimental)
+Adds cage escape, extreme rules attacks (chair, table, ladder), backstage arena, submission timing escape, entrance presentation, stamina, running attacks, grapples, reversals, signature and corner attacks. Multi-wrestler Rumble is a simplified prototype: additional NPCs enter every 20 seconds and can be thrown out nearby; the main rival is replaced on elimination. Five eliminations win. Entrances use the existing shared original soundtrack, not individual themes. Weapons are dedicated attack buttons rather than inventory pickups. All previous modes and local save keys are retained. Browser and mobile gameplay testing is still required.
