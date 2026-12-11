@@ -24,3 +24,7 @@ roster.push(...[
 ['Yokozan',1.04,1.65,'#c99572','#211c22','bun','#a42d35','Sumo Crush',8,65,'crush',100,28,{sumo:true}],
 ['The Gladiator',1.08,1.23,'#b97849','#211c1c','short','#bd2869','Gladiator Press',6,58,'press',99,76,{muscle:true}]
 ].map(([name,h,w,skin,hair,cut,color,finisher,unlock,damage,animation,power,speed,extra])=>({name,h,w,skin,hair,cut,color,finisher,unlock,damage,animation,power,speed,style:'Powerhouse',...extra})));
+
+roster.push({name:'Riot',h:1.11,w:1.18,skin:'#ce986d',hair:'#f04439',cut:'mohawk',color:'#d83b35',finisher:'Riot Bomb',unlock:6,damage:56,animation:'bomb',power:94,speed:79,beard:true,beardColor:'#50352b',style:'Powerhouse',height:'6′4″',weight:275},{name:'Neon Havoc',h:.98,w:.88,skin:'#dfb18c',hair:'#24bfff',hairAccent:'#a85bff',cut:'mohawk',color:'#492c80',finisher:'Neon Thunder Kick',unlock:4,damage:49,animation:'kick',power:78,speed:98,style:'High flyer',height:'5′11″',weight:210});
+
+roster.push({name:'The Tribal King',h:1.08,w:1.18,skin:'#bb825c',hair:'#19191e',cut:'long',color:'#24242a',finisher:'Royal Spear',unlock:5,damage:62,animation:'spear',power:98,speed:88,beard:true,beardColor:'#232024',tribal:true,style:'Powerhouse',height:'6′3″',weight:265});

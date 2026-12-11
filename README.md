@@ -1,3 +1,6 @@
+# V2.7 — Kick-out meter
+Human defenders can escape pins by timing the slower ball inside the green zone before 3.8 seconds. Lower HP narrows the zone and increases speed. NPC defenders retain automatic kick-out odds. Escaping at zero HP restores 1 HP. All V2.5 modes remain.
+
 # Road to Glory V2.1
 
 Based directly on V1.8. Individual records and six transferable championships are saved on this device. Select a superstar and challenge a champion. Upload all extracted files to the existing GitHub Pages repository. Feedback uses the current version in the email subject.
@@ -40,3 +43,11 @@ Drag the joystick while pressing attacks. Hold Block to reduce damage. Finishers
 
 ## V2.4
 28 wrestlers (16 men, 12 women). Adds The Outlaw, Dark Titan, Yokozan and The Gladiator. Original Unmovable synthesized match music with mute and volume. Replace all repository files with this package.
+
+## V2.5 Special Matches
+Choose Tag Team, select a different teammate, then press Tag Team again. Return to your corner to tag; resting partners heal. First pin wins. The Special Boat uses knockback and a Push button; first overboard loses. Both modes retain music and division restrictions.
+
+V2.7: During a human pin, tap anywhere on the game page to attempt a kick-out. The existing button also works. Ball speed and target sizes are unchanged.
+
+## V2.9
+Adds The Tribal King, with long black hair, beard, tribal tattoos, red necklace and Royal Spear (62 damage, 15-second charge). All prior modes remain.
