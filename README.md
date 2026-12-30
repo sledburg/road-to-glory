@@ -63,3 +63,6 @@ Adds cage escape, extreme rules attacks (chair, table, ladder), backstage arena,
 
 ## V3.3 Legendary Powers
 Unlockable wrestlers gain passive regeneration, attack bonuses, damage resistance and faster charge as described in the game update. Almighty starts at 150 HP and automatically escapes the first pin per bout. Finisher base damage is unchanged.
+
+## V3.4
+Five combat buttons. Walk over weapons in cage and extreme modes; Punch swings held weapons (three uses). Pin becomes Climb or Push in escape/elimination modes. Submit tags near your corner in tag mode. Existing save keys retained. Mobile testing pending.
